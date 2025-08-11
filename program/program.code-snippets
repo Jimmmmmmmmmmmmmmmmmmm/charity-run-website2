@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charity Run 2024 - Program Events</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="Program Events">
+        <h1>Program Events</h1>
+        <nav>
+            <ul>
+                <a href="home.html">
+                    <img src="https://images.racetec.net/results/racelogo/16634/16634_1191.jpg" alt="Charity Run" class="logo"> <!-- Logo của bạn -->
+                </a>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="program.html">Program Events</a></li>
+                <li><a href="general.html">General Information</a></li>
+                <li><a href="participation.html">Participation</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="inquiry.html">Inquiry</a></li>
+            </ul>
+        </nav>
+    </header>
+        <div class="Program">
+            <div class="Program-content">
+                <div class="Program-text">
+                    <h2>Event Details</h2>
+                    <p>The Charity Run 2024 will feature several activities including</p>
+                </div>
+            </div>
+        </div>
+        <br><br><br><br>
+        <!--table-->
+        <div class="event-table">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Today</th>
+                        <th>Activity</th>
+                        <th>Time</th>
+                        <th>Location</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Monday</td>
+                        <td><a href="#event1" class="no-underline">Fundraising for charity run for the heart</a></td>
+                        <td>7:00 AM - 09:00 AM</td>
+                        <td>Central Stadium</td>
+                    </tr>
+                    <tr>
+                        <td>Tuesday</td>    
+                        <td><a href="#event2" class="no-underline">Health Checkup Booth</a></td>
+                        <td>10:00 AM - 13:00 PM</td>
+                        <td>Medical Area</td>
+                    </tr>
+                    <tr>
+                        <td>Wednesday</td>
+                        <td><a href="#event3" class="no-underline">Community Yoga Session</a></td>
+                        <td>14:00 PM - 18:30 PM</td>
+                        <td>Indoor Arena</td>
+                    </tr>
+                    <tr>
+                        <td>Thursday</td>
+                        <td><a href="#event4" class="no-underline">Live Music Performance</a></td>
+                        <td>19:00 PM - 23:00 PM</td>
+                        <td>Outdoor Stage</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <br><br><br><br><br>
+        <!--thong tin chi tiet ve event 1-->
+        <div>
+            <div class="event-container" id="event1">
+              <div class="event-image">
+                <div class="event-info">
+                    <h2>Fundraising for charity run for the heart</h2>
+                    <p>On March 4, the announcement ceremony of the 10th Run for the heart event was held in Ho Chi Minh City. The program is coordinated by Gamuda Land and VinaCapital Foundation to raise funds to sponsor surgeries for poor children with congenital heart disease in Vietnam.</p>
+                    <p>According to Mr. Rad Kivette, General Director of VinaCapital Foundation, for over 10 years, Gamuda Land Vietnam has accompanied the Vietnam Heartbeat program of VinaCapital Foundation to bring surgical opportunities to more than 1,500 children. The series of fundraising programs Run for the Heart 2024 officially took place from mid-January 2024 in the form of online and offline. With the theme "Harmony of Life", the event hopes to spread love and promote the spirit of sports and health training.</p>
+                    <ul>
+                        <li><strong>7:00 AM - 09:00 AM, 23/3/2024</strong></li>
+                    </ul>
+                    <p><strong>Time:</strong> 11/10/2024</p>
+                    <p><strong>Location:</strong> Saigon Exhibition and Convention Center - SECC</p>
+                </div>  
+            </div>
+        </div>
+        <br><br><br><br><br><br><br><br><br><br><br>
+        <!--thong tin chi tiet ve event 2-->  
+        <div>
+            <div class="event-container" id="event2">
+              <div class="event-image">
+                <div class="event-info">
+                    <h2>Health Checkup Booth</h2>
+                    <p>According to the small event about the health check-up booth, we will open a booth that sells medical examination equipment and a place for health check-ups for friends who have registered for the big charity run event.</p>
+                    <p>Our goal in opening this booth is to ensure that those who register are in good health to play and dedicate themselves to the event.</p>
+                    <ul>
+                        <li><strong>10:00 AM - 13:00 PM, 23/3/2024</strong></li>
+                    </ul>
+                    <p><strong>Time:</strong>11/10/2024</p>
+                    <p><strong>Location:</strong> Saigon Exhibition and Convention Center - SECC</p>
+                </div>  
+            </div>
+        </div> 
+        <br><br><br><br><br><br><br><br><br><br><br>
+        <!--thong tin chi tiet ve event 3-->  
+        <div>
+            <div class="event-container" id="event3">
+              <div class="event-image">
+                <div class="event-info">
+                    <h2>Community Yoga Session</h2>
+                    <p>When we open these events, we always want to enhance the health of each individual as well as the producers and leaders who create these events, so we have invited yoga experts and the general yoga community to share knowledge and experience for those who are new to playing and practicing this subject.</p>
+                    <p>And our goal when creating a forum about yoga is for everyone to be interested in the subject and easily access it when meeting experts.</p>
+                    <ul>
+                        <li><strong>14:00 PM - 18:30 PM, 23/3/2024</strong></li>
+                    </ul>
+                    <p><strong>Time:</strong> 11/10/2024</p>
+                    <p><strong>Location:</strong> Saigon Exhibition and Convention Center - SECC</p>
+                </div>  
+            </div>
+        </div>    
+        <br><br><br><br><br><br><br><br><br><br><br>
+        <!--thong tin chi tiet ve event 4-->  
+        <div>
+            <div class="event-container" id="event4">
+              <div class="event-image">
+                <div class="event-info">
+                    <h2>Live Music Performance</h2>
+                    <p>To keep the atmosphere from being bland and boring, we have invested in Son Tung MTP and HIEUTHUHAI, and a few famous rappers to organize an extremely exciting outdoor music show.</p>
+                    <p>Our goal in bringing this program is to create an extremely hot atmosphere because most of the participants will love it and increasing the number of participants will make an extremely wonderful event in 2024.</p>
+                    <ul>
+                        <li><strong>19:00 PM - 23:00 PM, 23/3/2024</strong></li>
+                    </ul>
+                    <p><strong>Time:</strong> 11/10/2024</p>
+                    <p><strong>Location:</strong> Saigon Exhibition and Convention Center - SECC</p>
+                </div>  
+            </div>
+        </div>  
+        <br><br><br><br>
+    <footer class="footerhome" id="jun"> 
+        <div class="footer-tag">
+                <p>&copy; 2024 Charity Run Organization</p>
+                <h2>Location</h2>
+                <p>799 Nguyen Van Linh, Tan Phu Ward, Dist. 7, Hochiminh City, Vietnam</p>
+        </div>
+
+        <div class="footer-tag">
+                <h2>Quick Link</h2>
+                <a href="home.html">Home</a>
+                <a href="program.html">Program Events</a>
+                <a href="general.html">General Information</a>
+                <a href="participation.html">Participation</a>
+                <a href="about.html">About Us</a>
+                <a href="inquiry.html">Inquiry</a>
+        </div> 
+           
+        <div class="footer-tag">
+            <h2>Contact</h2>
+            <p>+84 369132468</p>
+            <p>+84 243 8224 030</p>
+            <p>operationsmile.org.vn</p>
+            <p>international@redcross.org.vn</p>
+            <p>https://www.facebook.com/redcross.org.vn/</p>
+            <p>https://www.facebook.com/Saigonchildren/</p>
+        </div>
+
+        <div class="footer-tag">
+            <h2>Follows</h2>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-youtube"></i>
+            <i class="fa-brands fa-linkedin-in"></i>
+        </div>
+    </footer>
+</body>
+</html>

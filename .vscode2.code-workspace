@@ -1,0 +1,34 @@
+{
+	"folders": [
+		{
+			"path": ".vscode"
+		},
+		{
+			"path": "about"
+		},
+		{
+			"path": "BEM"
+		},
+		{
+			"path": "charity-run-website"
+		},
+		{
+			"path": "general"
+		},
+		{
+			"path": "home"
+		},
+		{
+			"path": "img"
+		},
+		{
+			"path": "inquiry"
+		},
+		{
+			"path": "participation"
+		},
+		{
+			"path": "program"
+		}
+	]
+}

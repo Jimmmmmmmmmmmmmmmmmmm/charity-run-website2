@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charity Run 2024 - Inquiry</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="Inquiry Form">
+        <h1>Inquiry Form</h1>
+        <nav>
+            <ul>
+                <ul>
+                    <a href="home.html">
+                        <img src="https://images.racetec.net/results/racelogo/16634/16634_1191.jpg" alt="Charity Run" class="logo"> <!-- Logo của bạn -->
+                    </a>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="program.html">Program Events</a></li>
+                <li><a href="general.html">General Information</a></li>
+                <li><a href="participation.html">Participation</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="inquiry.html">Inquiry</a></li>
+            </ul>
+        </nav>
+    </header>
+    <br><br><br><br>
+    <div class="form-container">
+        <h2>Event Enquiry Form</h2>
+        <form id="enquiryForm" onsubmit="return validateForm()">
+            <div class="form-group">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter Your Name">
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Enter Correct Email Format">
+            </div>
+            <div class="form-group">
+                <label for="event">Interested Event:</label>
+                <select id="event" name="event">
+                    <option value="">Select Your Interested Event</option>
+                    <option value="To Join">To Join</option>
+                    <option value="Event Activities">Event Activities</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Category of Enquiry:</label>
+                <input type="checkbox" id="activities" name="category" value="Event Activities"> Event Activities<br>
+                <input type="checkbox" id="fees" name="category" value="Registration Fees"> Registration Fees<br>
+                <input type="checkbox" id="rules" name="category" value="Rules & Guidelines"> Rules & Guidelines<br>
+            </div>
+            <div class="form-group">
+                <label for="details">Detailed Enquiry:</label>
+                <textarea id="details" name="details" rows="4" placeholder="Type here..."></textarea>
+            </div>
+            <div class="form-buttons">
+                <input type="submit" value="Submit">
+                <input type="button" value="Cancel" onclick="clearForm()">
+            </div>
+        </form>
+    </div>
+    
+    <script>
+        function validateForm() {
+            var name = document.getElementById('name').value;
+            var email = document.getElementById('email').value;
+            var event = document.getElementById('event').value;
+            var details = document.getElementById('details').value;
+    
+            if (name == "" || email == "" || event == "" || details == "") {
+                alert("PLEASE ENTER THE VALUES!");
+                return false;
+            } else {
+                displayData();
+                return false; // Prevent form submission to server
+            }
+        }
+    
+        function displayData() {
+            var name = document.getElementById('name').value;
+            var email = document.getElementById('email').value;
+            var event = document.getElementById('event').value;
+            var details = document.getElementById('details').value;
+    
+            var resultWindow = window.open("", "_blank", "width=400,height=300");
+            resultWindow.document.write("<h2>Congratulations...!!!</h2>");
+            resultWindow.document.write("<p><b>Name</b>: " + name + "</p>");
+            resultWindow.document.write("<p><b>Email</b>: " + email + "</p>");
+            resultWindow.document.write("<p><b>Interested Event</b>: " + event + "</p>");
+            resultWindow.document.write("<p><b>Detailed Enquiry</b>: " + details + "</p>");
+        }
+    
+        function clearForm() {
+            document.getElementById('enquiryForm').reset();
+        }
+    </script>
+    <br><br><br><br>
+    <footer class="footerhome" id="jun"> 
+        <div class="footer-tag">
+                <p>&copy; 2024 Charity Run Organization</p>
+                <h2>Location</h2>
+                <p>799 Nguyen Van Linh, Tan Phu Ward, Dist. 7, Hochiminh City, Vietnam</p>
+            </div>
+
+        <div class="footer-tag">
+                <h2>Quick Link</h2>
+                <a href="home.html">Home</a>
+                <a href="program.html">Program Events</a>
+                <a href="general.html">General Information</a>
+                <a href="participation.html">Participation</a>
+                <a href="about.html">About Us</a>
+                <a href="inquiry.html">Inquiry</a>
+        </div> 
+           
+        <div class="footer-tag">
+            <h2>Contact</h2>
+            <p>+84 369132468</p>
+            <p>+84 243 8224 030</p>
+            <p>operationsmile.org.vn</p>
+            <p>international@redcross.org.vn</p>
+            <p>https://www.facebook.com/redcross.org.vn/</p>
+            <p>https://www.facebook.com/Saigonchildren/</p>
+        </div>
+
+        <div class="footer-tag">
+            <h2>Follows</h2>
+            <i><a href="https://www.facebook.com/redcross.org.vn/"><i class="fa-brands fa-facebook"></i></a></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-youtube"></i>
+            <i class="fa-brands fa-linkedin-in"></i>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charity Run 2024 - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="home">
+        <h1>Charity Run 2024</h1>
+        <nav>
+            <ul>
+                <a href="home.html">
+                    <img src="https://images.racetec.net/results/racelogo/16634/16634_1191.jpg" alt="Charity Run" id="jim" class="logo"> <!-- Logo của bạn -->
+                </a>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="program.html">Program Events</a></li>
+                <li><a href="general.html">General Information</a></li>
+                <li><a href="participation.html">Participation</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="inquiry.html">Inquiry</a></li>
+            </ul>
+        </nav>
+    </header>   
+    <main> 
+    </main>
+    <!-- Hero section (phần nội dung chính với hình ảnh và các nút bấm) -->
+    <div class="hero">
+        <div class="hero-content">
+            <h1>JOIN US IN RUNNING FOR A CAUSE AT SECC, HO CHI MINH CITY ON OCTOBER 11, 2024!</h1>
+            <div class="hero-buttons">
+                <a href="general.html#abc" class="btn-primary">Find a Charity</a>
+                <a href="#jun" class="btn-secondary">Contact Information</a>
+            </div>
+        </div>
+    </div>
+    <!-- đồng hồ -->
+    <div class="countdown-container"></div>
+        <h1>Countdown to Charity Run</h1>
+        <div id="countdown">
+            <div><span id="days"></span> Days</div>
+            <div><span id="hours"></span> Hours</div>
+            <div><span id="minutes"></span> Minutes</div>
+            <div><span id="seconds"></span> Seconds</div>
+        </div>
+    </div>
+    
+    <div class="over-view">
+        <div class="img overview">
+                <img src="img/overview.jpg"></img>
+        </div>
+        <div class="noidung">    
+                <h1>OverView</h1>
+                <p>The Charity Run 2024 website serves as a central hub for information about this philanthropic event, scheduled for October 11th at the Saigon Exhibition and Convention Center (SECC) in Ho Chi Minh City. Designed to promote the event, engage the public, and provide essential details for participants, the website aims to inspire individuals to join the cause and make a positive impact on the community.
+
+                    The website's core focus is to create a visually appealing and informative platform that effectively communicates the event's purpose, highlights the benefits of participation, and encourages individuals to sign up and contribute to the charitable cause.</p>
+        </div>
+    </div>
+    
+    
+    <footer class="footerhome" id="jun"> 
+        <div class="footer-tag">
+                <p>&copy; 2024 Charity Run Organization</p>
+                <h2>Location</h2>
+                <p>799 Nguyen Van Linh, Tan Phu Ward, Dist. 7, Hochiminh City, Vietnam</p>
+            </div>
+
+        <div class="footer-tag">
+                <h2>Quick Link</h2>
+                <a href="home.html">Home</a>
+                <a href="program.html">Program Events</a>
+                <a href="general.html">General Information</a>
+                <a href="participation.html">Participation</a>
+                <a href="about.html">About Us</a>
+                <a href="inquiry.html">Inquiry</a>
+        </div> 
+           
+        <div class="footer-tag">
+            <h2>Contact</h2>
+            <p>+84 369132468</p>
+            <p>+84 243 8224 030</p>
+            <p>operationsmile.org.vn</p>
+            <p> secc@secc.com.vn</p>
+        </div>
+
+        <div class="footer-tag">
+            <h2>Follows</h2>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-youtube"></i>
+            <i class="fa-brands fa-linkedin-in"></i>
+        </div>
+    </footer>
+     <!-- Chèn file JavaScript vào -->
+    <script src="script.js"></script>
+</body>
+</html>
